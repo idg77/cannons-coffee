@@ -1,3 +1,5 @@
+/* Imported Monserrat google font and then I applied to the body */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 /* Added boiler code */
 html{
     box-sizing: border-box;
@@ -7,8 +9,6 @@ html{
 *:after {
     box-sizing: inherit;
 }
-/* Imported Monserrat google font */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 /* Added features for body */
 body {
     color: black;
@@ -102,8 +102,8 @@ nav a {
     align-items:center;
     justify-content: center:
 }
-
-/* I changed color of section 1 */
+/* HOME PAGE STYLING */
+/* I changed color of section 1 of home page*/
 .section1{
 background-color: var(--white);
    } 
@@ -161,12 +161,13 @@ background-color: var(--white);
     padding-top: 2rem;
     padding-bottom: 2rem;
 }
-/* Added flex to section  */
+/* Added flex to section 2 cardwrapper (parent) to control cards (children) */
 .cardwrapper{
     display:flex;
     flex-flow: row wrap;
     gap: 1rem
 }
+/* Aligned cards and add padding, set up margin, and add flex properties for them not to fill extra space, no to shrink and start at 100% containers width*/
 .card{
     text-align: left;
     width: 100%;
@@ -174,6 +175,7 @@ background-color: var(--white);
     padding: 1rem 0;
     flex: 0 0 100%;
 }
+/* Added properties for image card */
 .card img{
     width: 100%;
     display: block;
@@ -181,6 +183,7 @@ background-color: var(--white);
     border-radius: 10px;
     margin-top: 1rem;
 }
+/* Styled the buttons for section2 */
 .button2{
     display: inline-block;
     background-color:var(--cataline);
@@ -195,6 +198,7 @@ background-color: var(--white);
      color: var(--white);
 }
 
+/* Made changes to header logo and cards for tablet set up */
 @media (min-width: 650px){
 .logo{
         flex-flow: row wrap;
@@ -230,6 +234,7 @@ h1{
     }
 }
 
+/* Made changes to header, header logo and cards for desktop setup */
 @media (min-width: 1000px){
     header{
         justify-content: space-between;
@@ -348,4 +353,113 @@ header{
 .card-img2 img{
      margin: 0;
 }
+}
+/* LOGIN PAGE */
+/* Styled login page form */
+form {
+	font-family: "Montserrat", sans-serif;
+    font-size: 1.125rem;
+    display: inline-block;
+	border: 1px solid var(--black);
+	border-radius: 10px;
+	padding: 2rem;
+	text-align: left;
+	background-color:  var(--lightblue);
+    margin: 2rem;
+    text-align: center;
+}
+label {
+	display: inline-block;
+	min-width: 200px;
+	text-align: center;
+}
+.login {
+    display: flex;
+    justify-content: center;
+}
+.formbutton{
+    background-color: var(--bluetiful);
+    color: var(--white);
+    padding: 0.5rem 2rem;
+    border-radius: 10px;
+}
+
+.containerlogin{
+    padding: 2rem;
+    width: 700px;
+    margin: 4rem auto;
+    text-align:center;
+}
+.containerlogin p{
+font-size: 1.5rem;
+color: var(--white);
+}
+/* INQUIRY PAGE */
+/* Used flex to center the form containter in the page */
+.inquiry{
+    display: flex;
+    justify-content: center;
+}
+.forminquiry{
+	font-family: "Montserrat", sans-serif;
+    font-size: 1.125rem;
+    display: inline-block;
+	border: 1px solid var(--black);
+	border-radius: 10px;
+	padding: 2rem;
+	text-align: center;
+    background: linear-gradient(135deg, var(--bluetiful), var(--lightblue));
+    margin: 2rem;
+    width: 70%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.forminquiry label{
+    text-align: left;
+}
+	
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea {
+	width: 100%;
+	padding: 8px;
+	margin-top: 4px;
+	border: 1px solid var(--white);
+	border-radius: 5px;
+	box-sizing: border-box;
+}
+
+.inquiry{
+    display: flex;
+    justify-content: center;
+}
+
+.inquirybutton{
+   width: 200px;
+	padding: 10px;
+	margin-top: 20px;
+	margin: auto;
+	background-color: var(--bluetiful);
+	color: var(--white);
+	border: none;
+	border-radius: 5px;
+	font-size: 16px;
+	cursor: pointer; 
+}
+
+.container{
+    background: linear-gradient(135deg, var(--vegan), var(--cataline));
+    width: 70%;
+    margin: 3rem auto;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 8px;
+}
+  
+.container p{
+    color: var(--white);
 }

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo-nav.png" alt="Cannons Coffee Logo, Beans of Joy" />
+            <h1>Cannons Coffee</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="latte.html">Coffee</a></li>
+                <li><a href="https://www.groundsandgold.com/" target="_blank">About</a></li>
+                <li><a href="mailto:desigro77@gmail.com">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="inquiry.html">Inquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="inquiry">
+        <form id="form" class="forminquiry">
+            <div class="name">
+                <label for="name">Name:</label>
+                <br />
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <br />
+
+            <div class="email">
+                <label for="email">Email: </label>
+                <br />
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <br />
+
+            <div class="phonenumber">
+                <label for="phonenumber">Phone number: </label>
+                <br />
+                <input type="tel" id="phonenumber" name="phonenumber" required>
+            </div>
+            <br />
+
+            <div class="comments">
+                <label for="comments">Comments: </label>
+                <br />
+                <textarea id="comments" name="comments"></textarea>
+            </div>
+            <br />
+
+            <div class="coffeeflavor">
+                <label for="flavor">Coffee Flavor</label>
+                <br />
+                <select id="flavor" name="flavor">
+                    <option value="">--Select coffee flavor--</option>
+                    <option value="vanilla">Vanilla</option>
+                    <option value="caramel">Caramel</option>
+                    <option value="hazelnut">Hazelnut</option>
+                    <option value="mocha">Mocha</option>
+                    <option value="cinnamon">Cinnamon</option>
+                </select>
+            </div>
+            <br />
+
+            <div class="interest">
+                <p>Please state your interest:</p>
+                <input type="radio" id="buyingcoffee" name="interest" value="buyingcoffee" />
+                <label for="buyingcoffee">Buying coffee</label>
+                <br />
+                <input type="radio" id="seekingemployment" name="interest" value="seekingemployment" />
+                <label for="seekingemployment">Seeking Employement</label>
+            </div>
+            <br />
+            <div class="inquiry">
+                <button type="submit" class="inquirybutton">Submit</button>
+            </div>
+        </form>
+        <div class="container">
+
+        </div>
+    </main>
+    <footer>
+        <img src="images/logo-footer.png" alt="Cannons Coffee, Beans of Joy! Est. 2014" />
+        <p>© 2026 Cannons Coffee. All Rights Reserved.</p>
+    </footer>
+
+    <script src="custom-inquiry.js"></script>
+</body>

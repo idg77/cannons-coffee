@@ -27,9 +27,11 @@ function onSubmit(event) {
 	let messageParagraph = document.createElement("p");
 	// 	Used dot notation and textContent to change the paragraph text value to the sentence variable
 	messageParagraph.textContent = sentence;
-	// 	Put the variable techParagraph inside the container (techParagrpah is now the child of the container)
-	container.appendChild(messageParagraph);
+	// 	Put the variable messageParagraph inside the container (messageParagrpah is now the child of the container)
+    container.appendChild(messageParagraph);
+    // Added a console log to display the array inthe console
     console.log(inquiryAnswer);
+    // Hidded the form and displayed container paragrpah in the user interface
     form.style.display = "none";
 	container.style.display = "block";
 }

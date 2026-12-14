@@ -253,19 +253,19 @@ h1{
         flex: 0 0 calc((100% - 3rem) / 4);
     }
 }
-
+/* Styled footer section  */
 footer img{
     max-width: 100%;
     margin-bottom: 0; 
 }
-
 footer{
     border-top: 4px solid var(--sunglow);
     text-align: center;
     padding: 1rem;
     color: var(--white);
 }
-
+/* LATTE PAGE */
+/* Centered logo in header */
 .logo1{
     display:flex;
     flex-flow:column;
@@ -273,26 +273,31 @@ footer{
     align-items:center;
     justify-content: center;
 }
+/* Applied display:flex to card wrapper so its child cards can be centered and aligned */
 .lattecardwrapper{
     display:flex;
     flex-flow: column;
     gap:0 2rem;
     padding: 2rem;
 }
+/* Aligned cards and make cards to stretch the full width of its parent*/
 .cardlatte{
     text-align: left;
     width: 100%;
     margin: 0 auto;
     padding-left: 0;
 }
+/* Added color to main container */
 .lattemain{
     background-color: var(--white);
 }
+/* Image container: fills its parent's width, resets margins and add space below */
 .card-img2 {
     width: 100%;
     margin: 0;
     margin-bottom: 1rem;
 }
+/* Made image to scale with the container and change image to be block to remove space below inline  */
 .card-img2 img{
     width: 100%;
     display: block;
@@ -301,7 +306,7 @@ footer{
 .text2{
     margin: 0;
 }
-
+/* Used media query to set up latte page elements for ipad setting */
 @media (min-width:649px){
 .logo1{
         flex-flow: row wrap;
@@ -340,7 +345,7 @@ footer{
     padding-top: 1.5rem;
 }  
 }
-
+/* Changed set up latte elements for desktop setting using media query */
 @media (min-width:1000px){
 header{
     align-items: last baseline;
@@ -354,6 +359,7 @@ header{
      margin: 0;
 }
 }
+
 /* LOGIN PAGE */
 /* Styled login page form */
 form {
@@ -368,28 +374,32 @@ form {
     margin: 2rem;
     text-align: center;
 }
+/* Centered form labels */
 label {
 	display: inline-block;
 	min-width: 200px;
 	text-align: center;
 }
+/* Flex div class login to flex button and center it  */
 .login {
     display: flex;
     justify-content: center;
 }
+/* Styled submit button */
 .formbutton{
-    background-color: var(--bluetiful);
+    background-color: var(--cataline);
     color: var(--white);
     padding: 0.5rem 2rem;
     border-radius: 10px;
 }
-
+/* Aligned and center container paragraph  */
 .containerlogin{
     padding: 2rem;
     width: 700px;
     margin: 4rem auto;
     text-align:center;
 }
+/* Change size and color of container paragraph text */
 .containerlogin p{
 font-size: 1.5rem;
 color: var(--white);
@@ -400,6 +410,7 @@ color: var(--white);
     display: flex;
     justify-content: center;
 }
+/* Styled and centered the form and added box-dizing to avoid content to overflow */
 .forminquiry{
 	font-family: "Montserrat", sans-serif;
     font-size: 1.125rem;
@@ -415,11 +426,11 @@ color: var(--white);
     text-align: left;
     box-sizing: border-box;
 }
-
+/* Styled form lables */
 .forminquiry label{
     text-align: left;
 }
-	
+/* Align input areas and add resize:vertical to avoid textarea overflowing  */
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -435,7 +446,7 @@ textarea {
 	box-sizing: border-box;
     resize: vertical;
 }
-
+/* Styled and center button */
 .inquirybutton{
    width: 200px;
 	padding: 10px;
@@ -448,7 +459,7 @@ textarea {
 	font-size: 16px;
 	cursor: pointer; 
 }
-
+/* Styled paragraph container */
 .container{
     background: linear-gradient(135deg, var(--vegan), var(--cataline));
     width: 70%;
@@ -457,7 +468,7 @@ textarea {
     padding: 2rem;
     border-radius: 8px;
 }
-  
+  /* Changed color of the container paragraph font */
 .container p{
     color: var(--white);
 }

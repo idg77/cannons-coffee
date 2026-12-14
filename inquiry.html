@@ -5,10 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <!-- Linked CSS styles page to HTML -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <!-- Created the header section with nav bar -->
     <header>
         <div class="logo">
             <img src="images/logo-nav.png" alt="Cannons Coffee Logo, Beans of Joy" />
@@ -25,8 +27,9 @@
             </ul>
         </nav>
     </header>
-
+    <!-- Wrapped form content in a main element -->
     <main class="inquiry">
+        <!-- Created name section using text type -->
         <form id="form" class="forminquiry">
             <div class="name">
                 <label for="name">Name:</label>
@@ -34,28 +37,28 @@
                 <input type="text" id="name" name="name" autocomplete="name" required>
             </div>
             <br />
-
+            <!-- Created email section using eamil type -->
             <div class="email">
                 <label for="email">Email: </label>
                 <br />
                 <input type="email" id="email" name="email" autocomplete="email" required>
             </div>
             <br />
-
+            <!-- Created phone number sectino using tel type -->
             <div class="phonenumber">
                 <label for="phonenumber">Phone number: </label>
                 <br />
                 <input type="tel" id="phonenumber" name="phonenumber" required>
             </div>
             <br />
-
+            <!-- Created a comments sectino using textarea -->
             <div class="comments">
                 <label for="comments">Comments: </label>
                 <br />
                 <textarea id="comments" name="comments"></textarea>
             </div>
             <br />
-
+            <!-- Created a flavor sectino using select/option -->
             <div class="coffeeflavor">
                 <label for="flavor">Coffee Flavor</label>
                 <br />
@@ -69,7 +72,7 @@
                 </select>
             </div>
             <br />
-
+            <!-- Created a interest section using type radio buttons -->
             <div class="interest">
                 <p>Please state your interest:</p>
                 <input type="radio" id="buyingcoffee" name="interest" value="buyingcoffee" />
@@ -79,19 +82,22 @@
                 <label for="seekingemployment">Seeking Employement</label>
             </div>
             <br />
+            <!-- Wrapped a button element with a div to flex it and center it-->
             <div class="inquiry">
                 <button type="submit" class="inquirybutton">Submit</button>
             </div>
         </form>
+        <!-- Created an empty container to add paragraph for message -->
         <div class="container">
 
         </div>
     </main>
+    <!-- Created footer seciton using footer element -->
     <footer>
         <img src="images/logo-footer.png" alt="Cannons Coffee, Beans of Joy! Est. 2014" />
         <p>© 2026 Cannons Coffee. All Rights Reserved.</p>
     </footer>
-
+    <!-- Connected my HTML to java script  -->
     <script src="custom-inquiry.js"></script>
 </body>
 

@@ -5,10 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <!-- Linked CSS styles page to HTML -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <!-- Created a header section containing the logo and navbar list -->
     <header>
         <div class="logo">
             <img src="images/logo-nav.png" alt="Cannons Coffee Logo, Beans of Joy" />
@@ -25,39 +27,44 @@
             </ul>
         </nav>
     </header>
+    <!-- Wrapped form into main container with class login -->
     <main class="login">
+        <!-- Createdd a form for login page-->
         <form id="formlogin">
+            <!-- Added name section in the form -->
             <div class="name">
                 <label for="name">Name: </label>
                 <input type="text" id="name" name="name" required>
             </div>
             <br />
-
+            <!-- Added email section -->
             <div class="email">
                 <label for="email">Email: </label>
                 <input type="email" id="email" name="email" required>
             </div>
             <br />
+            <!-- Added password section -->
             <div class="password">
                 <label for="password">Password: </label>
                 <input type="password" id="password" name="password" required>
             </div>
             <br />
+            <!-- Created the login submition button -->
             <div class="login">
                 <button type="submit" class="formbutton">LOGIN</button>
             </div>
         </form>
     </main>
-
+    <!-- Created an empty container for the welcome message paragraph -->
     <div class="containerlogin">
 
     </div>
-
+    <!-- Created the footer seciton with logo -->
     <footer>
         <img src="images/logo-footer.png" alt="Cannons Coffee, Beans of Joy! Est. 2014" />
         <p>© 2026 Cannons Coffee. All Rights Reserved.</p>
     </footer>
-
+    <!-- Linked page to javascript -->
     <script src="custom-login.js"></script>
 </body>
 
